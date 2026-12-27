@@ -14,6 +14,8 @@ Most of my open source work is on GitLab, where I have more than 20 merge reques
 - [Date labels that no longer get cut off](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/264875) in GitLab's vulnerabilities chart.
 - [Your own custom emoji listed first](https://github.com/zulip/zulip/pull/40232) in Zulip's settings.
 
+[View all on GitLab](https://gitlab.com/groups/gitlab-org/-/merge_requests?scope=all&state=merged&author_username=prabhakarrai)
+
 ## Projects
 
 ### [Raintrove](https://raintrove.com)
@@ -25,8 +27,6 @@ A Chrome extension that finds a bookmark from whatever you remember about it. It
 ### [Otaku Haven](https://prabhakarrai17.github.io)
 
 A concept store for anime figures, built around proving they're authentic. You can click through the [live prototype](https://prabhakarrai17.github.io) or read the [case study](https://prabhakarrai.com/work/building-a-collectible-driven-e-commerce-experience-for-india-s-growing-anime-market).
-
-<a href="https://prabhakarrai17.github.io"><img src="images/otaku-haven.png" width="100%" alt="Three phone screens: the home feed, a figure marked Verified Authentic, and a map of nearby stores with stock."></a>
 
 ### [@gitaashtavakra](https://x.com/gitaashtavakra)
 
